@@ -1,2 +1,2 @@
 # delta-demo
-This is a practise repo.
+This is a practise repo..
